@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join | Amersham Runners Club</title>
+  <meta name="description" content="Join the running club with a simple form and links.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <div class="brand">Amersham Runners Club</div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="events.html">Events</a>
+        <a href="join.html">Join</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+
+    <section class="panel">
+      <div class="kicker">Join links</div>
+      <h1>Become a member</h1>
+      <p>Use this page to collect sign-ups or direct people to your WhatsApp group, email list, or registration form.</p>
+
+      <div class="cta">
+        <a class="btn primary" href="https://wa.me/447000000000?text=Hi%20I%27d%20like%20to%20join%20the%20club" target="_blank" rel="noreferrer">Join on WhatsApp</a>
+        <a class="btn secondary" href="mailto:club@example.com">Email the club</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="panel">
+        <h2>Join form</h2>
+        <form class="form" name="join" method="post" action="/thank-you.html" netlify>
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="email" name="email" placeholder="Your email" required>
+          <input type="text" name="preferred_session" placeholder="Preferred session">
+          <textarea name="message" placeholder="Tell us about your running goals"></textarea>
+          <button class="btn primary" type="submit">Send request</button>
+        </form>
+      </div>
+      <div class="panel">
+        <h2>Member links</h2>
+        <div class="list">
+          <div class="item">WhatsApp group invite link.</div>
+          <div class="item">Club calendar link.</div>
+          <div class="item">Newsletter sign-up link.</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">Netlify can handle this form automatically when you deploy the site there [web:31][web:34].</div>
+  </div>
+</body>
+</html>
